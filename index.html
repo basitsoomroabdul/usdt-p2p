@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111116">
+  <title>USDT P2P Marketplace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand-block">
+      <div class="brand-kicker">USDT P2P MARKETPLACE</div>
+      <div class="brand-name">USDT P2P Buy/Sell</div>
+      <div class="brand-sub">USDT Only <span>•</span> TRC20 &amp; BEP20</div>
+    </div>
+    <nav class="side-nav" aria-label="Main navigation">
+      <button class="nav-item active" data-page="home"><span class="nav-icon">⌂</span><span><b>HOME</b><small>Balances, Stats &amp; Notices</small></span></button>
+      <button class="nav-item" data-page="buy"><span class="nav-icon">🛒</span><span><b>BUY</b><small>Company USDT Buy Orders</small></span></button>
+      <button class="nav-item" data-page="team"><span class="nav-icon">♟</span><span><b>MY TEAM</b><small>Referral Levels &amp; Reports</small></span></button>
+      <button class="nav-item" data-page="sell"><span class="nav-icon">⇄</span><span><b>SELL</b><small>USDT Sell Orders &amp; Payouts</small></span></button>
+      <button class="nav-item" data-page="mine"><span class="nav-icon">●</span><span><b>MINE</b><small>Profile, Wallets &amp; Histories</small></span></button>
+    </nav>
+    <div class="company-note"><div class="note-shield">◆</div><div><b>Company Order System</b><p>All Buy Offers and Sell Payouts are managed by the company on TRC20 and BEP20 USDT.</p></div></div>
+  </aside>
+
+  <main class="main-area">
+    <header class="topbar">
+      <button class="mobile-menu icon-button" id="menuBtn" aria-label="Open menu">☰</button>
+      <div class="top-brand"><div class="tether-logo">₮</div><strong>USDT P2P Buy/Sell</strong></div>
+      <div class="top-actions"><span class="network-pill">TRC20 <i>•</i> BEP20</span><span class="gold-pill">USDT Only</span><button class="icon-button" id="notificationBtn" aria-label="Notifications">♧<em></em></button><button class="icon-button" id="supportBtn" aria-label="Customer support">☏</button></div>
+    </header>
+
+    <section class="page active" id="page-home">
+      <div class="hero">
+        <div class="hero-copy"><div class="eyebrow">WELCOME TO YOUR EXCHANGE</div><h1>Welcome to<br><span>USDT P2P</span> Marketplace</h1><p>Buy and Sell USDT securely with confidence.</p><button class="primary-btn" data-go="buy">➤ &nbsp; Get Started <span>→</span></button></div>
+        <div class="coin-scene" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="coin">₮</div><div class="mini-coin one">₮</div><div class="mini-coin two">₮</div><div class="coin-platform"></div></div>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card"><div class="stat-icon wallet">▰</div><div><strong id="totalVolume">$12,500+</strong><small>Total Volume</small></div></article>
+        <article class="stat-card"><div class="stat-icon people">♟</div><div><strong id="activeUsers">8,420+</strong><small>Active Users</small></div></article>
+        <article class="stat-card"><div class="stat-icon lightning">ϟ</div><div><strong>99.9%</strong><small>Success Rate</small></div></article>
+        <article class="stat-card"><div class="stat-icon shield">✓</div><div><strong>24/7</strong><small>Support</small></div></article>
+      </div>
+
+      <div class="section-heading"><span></span><h2>Quick Actions</h2></div>
+      <div class="quick-grid">
+        <button class="quick-card" data-go="home"><span class="quick-icon home-icon">⌂</span><b>HOME</b><small>Check Overview</small><i>→</i></button>
+        <button class="quick-card" data-go="buy"><span class="quick-icon buy-icon">🛒</span><b>BUY</b><small>Place Buy Order</small><i>→</i></button>
+        <button class="quick-card" data-go="team"><span class="quick-icon team-icon">♟</span><b>MY TEAM</b><small>View Referrals</small><i>→</i></button>
+        <button class="quick-card" data-go="sell"><span class="quick-icon sell-icon">⇄</span><b>SELL</b><small>Create Sell Order</small><i>→</i></button>
+        <button class="quick-card" data-go="mine"><span class="quick-icon mine-icon">●</span><b>MINE</b><small>Manage Account</small><i>→</i></button>
+      </div>
+
+      <div class="section-heading transaction-heading"><span></span><h2>Recent Transactions</h2><button class="text-button" data-go="mine">View all →</button></div>
+      <div class="table-wrap"><table><thead><tr><th>ORDER ID</th><th>AMOUNT</th><th>TYPE</th><th>DATE</th><th>STATUS</th></tr></thead><tbody id="transactionsBody"><tr class="empty-row"><td colspan="5">No transactions yet. Your latest orders will appear here.</td></tr></tbody></table></div>
+      <p class="demo-note">Preview interface · Connect your secure backend to display live account data.</p>
+    </section>
+
+    <section class="page" id="page-buy">
+      <div class="page-title"><div><div class="eyebrow">COMPANY USDT ORDERS</div><h1>Buy <span>USDT</span></h1><p>Create a deposit order using TRC20 or BEP20.</p></div><span class="gold-pill">USDT Only</span></div>
+      <div class="form-layout"><div class="panel order-panel"><h2>Buy USDT</h2><label>Network</label><div class="choice-row"><button class="choice active" data-network="TRC20">TRC20</button><button class="choice" data-network="BEP20">BEP20</button></div><label for="buyAmount">You want to buy</label><div class="amount-input"><input id="buyAmount" type="number" min="1" placeholder="0.00"><span>USDT</span></div><div class="helper">Minimum order: 10 USDT</div><button class="primary-btn full" id="createBuy">Continue to deposit <span>→</span></button><p class="form-message" id="buyMessage"></p></div><div class="panel info-panel"><div class="info-symbol">₮</div><h3>Company-managed orders</h3><p>Your buy request will be created by the platform. Deposit instructions and a unique address should be supplied by the connected backend.</p><div class="info-line"><span>Supported networks</span><b>TRC20 · BEP20</b></div><div class="info-line"><span>Asset</span><b>USDT</b></div></div></div>
+    </section>
+
+    <section class="page" id="page-sell">
+      <div class="page-title"><div><div class="eyebrow">USDT PAYOUT REQUEST</div><h1>Sell <span>USDT</span></h1><p>Submit a sell request for company review.</p></div><span class="gold-pill">Secure payout</span></div>
+      <div class="form-layout"><div class="panel order-panel"><h2>Sell USDT</h2><label>Network</label><div class="choice-row"><button class="choice active" data-network="TRC20">TRC20</button><button class="choice" data-network="BEP20">BEP20</button></div><label for="sellAmount">Amount to sell</label><div class="amount-input"><input id="sellAmount" type="number" min="1" placeholder="0.00"><span>USDT</span></div><label for="payoutAddress">Your payout wallet address</label><input class="text-input" id="payoutAddress" placeholder="Enter TRC20 / BEP20 address"><button class="primary-btn full" id="createSell">Submit sell request <span>→</span></button><p class="form-message" id="sellMessage"></p></div><div class="panel info-panel"><div class="info-symbol">⇄</div><h3>Before you submit</h3><p>Check your selected network and wallet address carefully. Sell orders may require confirmation and admin approval.</p><div class="info-line"><span>Order handling</span><b>Company managed</b></div><div class="info-line"><span>Order status</span><b>Pending review</b></div></div></div>
+    </section>
+
+    <section class="page" id="page-team">
+      <div class="page-title"><div><div class="eyebrow">YOUR REFERRAL NETWORK</div><h1>My <span>Team</span></h1><p>Manage your referral information.</p></div></div>
+      <div class="panel team-panel"><h2>Referral link</h2><p>Share your referral link with people you invite.</p><div class="copy-row"><input id="referralLink" readonly value="Connect account to generate your referral link"><button class="primary-btn" id="copyReferral">Copy link</button></div><div class="empty-state">Referral members and level reports will appear here when connected to your account.</div></div>
+    </section>
+
+    <section class="page" id="page-mine">
+      <div class="page-title"><div><div class="eyebrow">ACCOUNT &amp; HISTORY</div><h1>My <span>Account</span></h1><p>Profile, wallets and transaction history.</p></div></div>
+      <div class="profile-grid"><div class="panel profile-card"><div class="avatar">U</div><h2>My Profile</h2><p>Sign in to view your account details.</p><div class="info-line"><span>Account status</span><b class="pending-text">Not connected</b></div><div class="info-line"><span>Verification</span><b>Not available</b></div></div><div class="panel profile-card"><div class="info-symbol">₮</div><h2>Wallets</h2><p>Your available and locked USDT balances.</p><div class="info-line"><span>Available balance</span><b>— USDT</b></div><div class="info-line"><span>Locked balance</span><b>— USDT</b></div></div></div>
+    </section>
+  </main>
+</div>
+
+<nav class="bottom-nav" aria-label="Mobile navigation">
+  <button class="bottom-item active" data-page="home"><span>⌂</span><b>HOME</b></button>
+  <button class="bottom-item" data-page="buy"><span>🛒</span><b>BUY</b></button>
+  <button class="bottom-item" data-page="team"><span>♟</span><b>MY TEAM</b></button>
+  <button class="bottom-item" data-page="sell"><span>⇄</span><b>SELL</b></button>
+  <button class="bottom-item" data-page="mine"><span>●</span><b>MINE</b></button>
+</nav>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body></html>
